@@ -1,0 +1,13 @@
+@use '/src/styles/mixin.scss' as m;
+
+.page {
+    @include m.flex-layout(column);
+
+    &>section {
+        @include m.flex-layout(column);
+
+        .rankTitle {
+            @include m.flex-layout(column, center, normal, 0);
+        }
+    }
+}
