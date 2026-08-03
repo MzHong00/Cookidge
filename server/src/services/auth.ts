@@ -58,7 +58,7 @@ export const issueToken = (
 
   try {
     return jwt.sign(payload, config.jwtSecretKey as string, {
-      expiresIn: expireTime,
+      expiresIn: expireTime as jwt.SignOptions["expiresIn"],
       issuer: "cookidge",
     });
   } catch (error) {

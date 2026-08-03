@@ -8,8 +8,8 @@
 }
 
 :root {
-  --foreground: 237, 237, 237;
-  --background: 10, 10, 10;
+  --foreground: 10, 10, 10;
+  --background: 237, 237, 237;
   --color-main: 96, 159, 255;
   --color-dark-light: 67, 73, 87;
   --color-dark: 37, 40, 48;
@@ -28,8 +28,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: 237, 237, 237;
-    --foreground: 10, 10, 10;
+    --background: 10, 10, 10;
+    --foreground: 237, 237, 237;
   }
 }
 
