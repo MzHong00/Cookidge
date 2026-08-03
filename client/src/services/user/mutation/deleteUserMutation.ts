@@ -10,7 +10,7 @@ export const useDeleteUserMutation = () => {
   return useMutation({
     mutationFn: () => UserService.deleteUser(),
     onSuccess: async () => {
-      window.location.href = `${process.env.NEXT_PUBLIC_CLIENT}`;
+      window.location.href = window.location.origin;
     },
     onError: (error: AxiosError<{ message: string }>) => {
       alertEnqueue({

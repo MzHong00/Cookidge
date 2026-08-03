@@ -17,6 +17,6 @@ export class AuthService {
       code: code,
     });
 
-    window.location.href = `${process.env.NEXT_PUBLIC_CLIENT}`;
+    window.location.href = window.location.origin;
   }
 }
